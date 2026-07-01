@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wander &amp; Wave | Tour &amp; Travel Agency</title>
+<meta name="description" content="Wander & Wave — curated tour packages, unforgettable destinations, and unforgettable memories. Book your next adventure today.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+<link rel="stylesheet" href="css/animation.css">
+</head>
+<body>
+
+<!-- Header -->
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="logo"><i class="fa-solid fa-compass"></i> Wander &amp; Wave</a>
+    <nav class="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="about.html">About</a>
+      <a href="packages.html">Packages</a>
+      <a href="destinations.html">Destinations</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="services.html">Services</a>
+      <a href="blog.html">Blog</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" aria-label="Toggle dark mode"><i class="fa-solid fa-moon"></i></button>
+      <a href="contact.html" class="btn btn-primary">Book Now</a>
+      <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="hero-slide active" style="background-image:url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=75')"></div>
+  <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1500835556837-99ac94a94552?auto=format&fit=crop&w=1600&q=75')"></div>
+  <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1600&q=75')"></div>
+
+  <div class="container">
+    <div class="hero-content">
+      <span class="eyebrow">✈ Over 500 curated tours worldwide</span>
+      <h1>Explore The World With Confidence</h1>
+      <p>From tropical shores to mountain peaks, discover handcrafted travel packages designed around your dream destination.</p>
+      <div class="hero-buttons">
+        <a href="packages.html" class="btn btn-primary"><i class="fa-solid fa-plane-departure"></i> Explore Packages</a>
+        <a href="contact.html" class="btn btn-outline" style="background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.5);color:#fff;">Contact Us</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-dots">
+    <button class="active" aria-label="Slide 1"></button>
+    <button aria-label="Slide 2"></button>
+    <button aria-label="Slide 3"></button>
+  </div>
+</section>
+
+<!-- Tour Search -->
+<div class="container">
+  <form class="search-box" id="tour-search">
+    <div class="search-field">
+      <label for="s-dest">Destination</label>
+      <select id="s-dest">
+        <option>Any Destination</option>
+        <option>Bali, Indonesia</option>
+        <option>Santorini, Greece</option>
+        <option>Swiss Alps</option>
+        <option>Dubai, UAE</option>
+        <option>Kyoto, Japan</option>
+      </select>
+    </div>
+    <div class="search-field">
+      <label for="s-date">Check-in</label>
+      <input type="date" id="s-date">
+    </div>
+    <div class="search-field">
+      <label for="s-days">Duration</label>
+      <select id="s-days">
+        <option>3-5 Days</option>
+        <option>6-8 Days</option>
+        <option>9-12 Days</option>
+        <option>12+ Days</option>
+      </select>
+    </div>
+    <div class="search-field">
+      <label for="s-guests">Guests</label>
+      <select id="s-guests">
+        <option>1 Guest</option>
+        <option>2 Guests</option>
+        <option>3-5 Guests</option>
+        <option>6+ Guests</option>
+      </select>
+    </div>
+    <button type="submit" class="btn btn-primary"><i class="fa-solid fa-magnifying-glass"></i> Search</button>
+  </form>
+</div>
+
+<!-- Popular Destinations -->
+<section>
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="eyebrow">Top Picks</span>
+      <h2>Popular Destinations</h2>
+      <p>Handpicked locations our travelers fall in love with, year after year.</p>
+    </div>
+    <div class="card-grid reveal-stagger reveal">
+      <a href="destinations.html" class="dest-card">
+        <img src="https://images.unsplash.com/photo-1518684079-3c830dcef090?auto=format&fit=crop&w=700&q=70" alt="Dubai skyline">
+        <div class="overlay"><span>United Arab Emirates</span><h3>Dubai</h3></div>
+      </a>
+      <a href="destinations.html" class="dest-card">
+        <img src="https://images.unsplash.com/photo-1544644181-1484b3fdfc62?auto=format&fit=crop&w=700&q=70" alt="Santorini blue domes">
+        <div class="overlay"><span>Greece</span><h3>Santorini</h3></div>
+      </a>
+      <a href="destinations.html" class="dest-card">
+        <img src="https://images.unsplash.com/photo-1554797589-7241bb691973?auto=format&fit=crop&w=700&q=70" alt="Bali temple">
+        <div class="overlay"><span>Indonesia</span><h3>Bali</h3></div>
+      </a>
+      <a href="destinations.html" class="dest-card">
+        <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=700&q=70" alt="Swiss Alps">
+        <div class="overlay"><span>Switzerland</span><h3>Swiss Alps</h3></div>
+      </a>
+      <a href="destinations.html" class="dest-card">
+        <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=700&q=70" alt="Kyoto Japan">
+        <div class="overlay"><span>Japan</span><h3>Kyoto</h3></div>
+      </a>
+      <a href="destinations.html" class="dest-card">
+        <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=700&q=70" alt="Paris Eiffel Tower">
+        <div class="overlay"><span>France</span><h3>Paris</h3></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Featured Packages -->
+<section class="bg-alt">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="eyebrow">Best Sellers</span>
+      <h2>Featured Packages</h2>
+      <p>All-inclusive journeys crafted for comfort, adventure, and unforgettable memories.</p>
+    </div>
+    <div class="card-grid reveal-stagger reveal">
+      <div class="package-card">
+        <div class="thumb">
+          <span class="badge">-15%</span>
+          <img src="https://images.unsplash.com/photo-1554797589-7241bb691973?auto=format&fit=crop&w=700&q=70" alt="Bali escape package">
+        </div>
+        <div class="body">
+          <h3>Bali Tropical Escape</h3>
+          <div class="meta">
+            <span><i class="fa-regular fa-clock"></i> 6 Days</span>
+            <span><i class="fa-solid fa-location-dot"></i> Bali, ID</span>
+          </div>
+          <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i> 4.5 (212)</div>
+          <div class="footer-row">
+            <div class="price">$799 <small>/ person</small></div>
+            <a href="package-details.html" class="btn btn-outline">Book Now</a>
+          </div>
+        </div>
+      </div>
+      <div class="package-card">
+        <div class="thumb">
+          <span class="badge">Popular</span>
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="Swiss Alps package">
+        </div>
+        <div class="body">
+          <h3>Swiss Alps Adventure</h3>
+          <div class="meta">
+            <span><i class="fa-regular fa-clock"></i> 8 Days</span>
+            <span><i class="fa-solid fa-location-dot"></i> Switzerland</span>
+          </div>
+          <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i> 5.0 (168)</div>
+          <div class="footer-row">
+            <div class="price">$1,299 <small>/ person</small></div>
+            <a href="package-details.html" class="btn btn-outline">Book Now</a>
+          </div>
+        </div>
+      </div>
+      <div class="package-card">
+        <div class="thumb">
+          <span class="badge">New</span>
+          <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=700&q=70" alt="Paris package">
+        </div>
+        <div class="body">
+          <h3>Romantic Paris Getaway</h3>
+          <div class="meta">
+            <span><i class="fa-regular fa-clock"></i> 5 Days</span>
+            <span><i class="fa-solid fa-location-dot"></i> Paris, FR</span>
+          </div>
+          <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i> 4.2 (95)</div>
+          <div class="footer-row">
+            <div class="price">$999 <small>/ person</small></div>
+            <a href="package-details.html" class="btn btn-outline">Book Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:50px;">
+      <a href="packages.html" class="btn btn-primary">View All Packages</a>
+    </div>
+  </div>
+</section>
+
+<!-- Why Choose Us -->
+<section>
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="eyebrow">Our Promise</span>
+      <h2>Why Choose Wander &amp; Wave</h2>
+      <p>We handle the logistics so you can focus on the experience.</p>
+    </div>
+    <div class="features-grid reveal-stagger reveal">
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fa-solid fa-shield-halved"></i></div>
+        <h3>Trusted &amp; Secure</h3>
+        <p>Verified partners and secure payments on every booking.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fa-solid fa-tags"></i></div>
+        <h3>Best Price Guarantee</h3>
+        <p>Transparent pricing with no hidden fees, ever.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fa-solid fa-headset"></i></div>
+        <h3>24/7 Support</h3>
+        <p>Our travel experts are available whenever you need us.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fa-solid fa-route"></i></div>
+        <h3>Custom Itineraries</h3>
+        <p>Tailor-made journeys that fit your pace and passions.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Services -->
+<section class="bg-alt">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="eyebrow">What We Offer</span>
+      <h2>Our Services</h2>
+      <p>Everything you need for a seamless trip, in one place.</p>
+    </div>
+    <div class="card-grid reveal-stagger reveal">
+      <div class="service-card">
+        <div class="icon"><i class="fa-solid fa-hotel"></i></div>
+        <div><h3>Hotel Booking</h3><p>Hand-picked stays from boutique hotels to luxury resorts.</p></div>
+      </div>
+      <div class="service-card">
+        <div class="icon"><i class="fa-solid fa-plane"></i></div>
+        <div><h3>Flight Booking</h3><p>Competitive fares across all major global airlines.</p></div>
+      </div>
+      <div class="service-card">
+        <div class="icon"><i class="fa-solid fa-van-shuttle"></i></div>
+        <div><h3>Local Transport</h3><p>Airport transfers and private transport arranged for you.</p></div>
+      </div>
+      <div class="service-card">
+        <div class="icon"><i class="fa-solid fa-person-hiking"></i></div>
+        <div><h3>Guided Tours</h3><p>Expert local guides for immersive cultural experiences.</p></div>
+      </div>
+      <div class="service-card">
+        <div class="icon"><i class="fa-solid fa-umbrella-beach"></i></div>
+        <div><h3>Honeymoon Packages</h3><p>Romantic getaways crafted for unforgettable memories.</p></div>
+      </div>
+      <div class="service-card">
+        <div class="icon"><i class="fa-solid fa-file-shield"></i></div>
+        <div><h3>Travel Insurance</h3><p>Comprehensive coverage so you can travel worry-free.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Stats -->
+<section style="background:linear-gradient(120deg, var(--color-primary-dark), var(--color-primary));">
+  <div class="container">
+    <div class="stats-bar reveal">
+      <div class="stat-item"><div class="num" data-count="24500" data-suffix="+">0</div><p>Happy Travelers</p></div>
+      <div class="stat-item"><div class="num" data-count="120" data-suffix="+">0</div><p>Destinations</p></div>
+      <div class="stat-item"><div class="num" data-count="580" data-suffix="+">0</div><p>Tour Packages</p></div>
+      <div class="stat-item"><div class="num" data-count="15" data-suffix="+">0</div><p>Years Experience</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section>
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="eyebrow">Testimonials</span>
+      <h2>What Our Travelers Say</h2>
+    </div>
+    <div class="testimonial-slider reveal">
+      <div class="testimonial-track">
+        <div class="testimonial-slide">
+          <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Amelia Clarke">
+          <p>"Wander & Wave planned our entire honeymoon down to the last detail. Every hotel, every transfer, flawless."</p>
+          <h4>Amelia Clarke</h4>
+          <span>Bali Trip, 2026</span>
+        </div>
+        <div class="testimonial-slide">
+          <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Daniel Osei">
+          <p>"Best travel agency I've used. The guided tour in Kyoto was the highlight of our whole year."</p>
+          <h4>Daniel Osei</h4>
+          <span>Japan Tour, 2025</span>
+        </div>
+        <div class="testimonial-slide">
+          <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Priya Nair">
+          <p>"Responsive support team and unbeatable prices. Booked our Swiss Alps trip in minutes."</p>
+          <h4>Priya Nair</h4>
+          <span>Switzerland Tour, 2025</span>
+        </div>
+      </div>
+      <div class="testimonial-nav">
+        <button class="active" aria-label="Testimonial 1"></button>
+        <button aria-label="Testimonial 2"></button>
+        <button aria-label="Testimonial 3"></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Gallery Preview -->
+<section class="bg-alt">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="eyebrow">Moments</span>
+      <h2>Gallery Preview</h2>
+      <p>A glimpse into the journeys our travelers have taken with us.</p>
+    </div>
+    <div class="gallery-grid reveal">
+      <div class="gallery-item wide"><img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=800&q=70" alt="Mountain lake"></div>
+      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1499591934245-40b55745b905?auto=format&fit=crop&w=500&q=70" alt="Mountain landscape"></div>
+      <div class="gallery-item tall"><img src="https://images.unsplash.com/photo-1544644181-1484b3fdfc62?auto=format&fit=crop&w=500&q=70" alt="Santorini"></div>
+      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1518684079-3c830dcef090?auto=format&fit=crop&w=500&q=70" alt="Dubai"></div>
+      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=500&q=70" alt="Kyoto"></div>
+    </div>
+    <div style="text-align:center;margin-top:40px;">
+      <a href="gallery.html" class="btn btn-outline">View Full Gallery</a>
+    </div>
+  </div>
+</section>
+
+<!-- Newsletter -->
+<section>
+  <div class="container">
+    <div class="newsletter reveal">
+      <div>
+        <h2>Get Exclusive Travel Deals</h2>
+        <p>Subscribe to our newsletter and never miss a discount on your next trip.</p>
+      </div>
+      <form class="newsletter-form" id="newsletter-form">
+        <input type="email" placeholder="Enter your email" required>
+        <button type="submit" class="btn btn-light">Subscribe</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="index.html" class="logo"><i class="fa-solid fa-compass"></i> Wander &amp; Wave</a>
+        <p>Crafting unforgettable journeys since 2011. Your trusted partner for tours, flights, and stays across the globe.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="packages.html">Packages</a></li>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="blog.html">Blog</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <ul class="footer-contact">
+          <li><i class="fa-solid fa-location-dot"></i> 24 Marine Drive, Mumbai, India</li>
+          <li><i class="fa-solid fa-phone"></i> +91 98765 43210</li>
+          <li><i class="fa-solid fa-envelope"></i> hello@wanderwave.com</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Wander &amp; Wave. All rights reserved.</span>
+      <div><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Sitemap</a></div>
+    </div>
+  </div>
+</footer>
+
+<button class="scroll-top" aria-label="Scroll to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+<script src="js/script.js"></script>
+<script src="js/slider.js"></script>
+<script src="js/gallery.js"></script>
+<script src="js/validation.js"></script>
+</body>
+</html>

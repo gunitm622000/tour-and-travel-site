@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery | Wander &amp; Wave</title>
+<meta name="description" content="Browse photos from our travelers' journeys across beaches, mountains, and cities around the world.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+<link rel="stylesheet" href="css/animation.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="logo"><i class="fa-solid fa-compass"></i> Wander &amp; Wave</a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="packages.html">Packages</a>
+      <a href="destinations.html">Destinations</a>
+      <a href="gallery.html" class="active">Gallery</a>
+      <a href="services.html">Services</a>
+      <a href="blog.html">Blog</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" aria-label="Toggle dark mode"><i class="fa-solid fa-moon"></i></button>
+      <a href="contact.html" class="btn btn-primary">Book Now</a>
+      <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<section class="page-hero" style="background-image:url('https://images.unsplash.com/photo-1499591934245-40b55745b905?auto=format&fit=crop&w=1600&q=70')">
+  <div class="content">
+    <h1>Gallery</h1>
+    <div class="breadcrumb"><a href="index.html">Home</a> / <span>Gallery</span></div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="gallery-filters reveal">
+      <button class="active" data-filter="all">All</button>
+      <button data-filter="beach">Beach</button>
+      <button data-filter="mountain">Mountain</button>
+      <button data-filter="city">City</button>
+      <button data-filter="culture">Culture</button>
+    </div>
+
+    <div class="gallery-grid reveal">
+      <div class="gallery-item wide" data-category="mountain"><img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=900&q=70" alt="Mountain lake"><span class="zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span></div>
+      <div class="gallery-item" data-category="mountain"><img src="https://images.unsplash.com/photo-1499591934245-40b55745b905?auto=format&fit=crop&w=500&q=70" alt="Mountain landscape"><span class="zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span></div>
+      <div class="gallery-item tall" data-category="beach"><img src="https://images.unsplash.com/photo-1544644181-1484b3fdfc62?auto=format&fit=crop&w=500&q=70" alt="Santorini"><span class="zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span></div>
+      <div class="gallery-item" data-category="city"><img src="https://images.unsplash.com/photo-1518684079-3c830dcef090?auto=format&fit=crop&w=500&q=70" alt="Dubai"><span class="zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span></div>
+      <div class="gallery-item" data-category="culture"><img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=500&q=70" alt="Kyoto"><span class="zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span></div>
+      <div class="gallery-item wide" data-category="city"><img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=900&q=70" alt="Paris"><span class="zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span></div>
+      <div class="gallery-item" data-category="beach"><img src="https://images.unsplash.com/photo-1554797589-7241bb691973?auto=format&fit=crop&w=500&q=70" alt="Bali temple"><span class="zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span></div>
+      <div class="gallery-item tall" data-category="mountain"><img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=500&q=70" alt="Swiss Alps"><span class="zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span></div>
+      <div class="gallery-item" data-category="beach"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=500&q=70" alt="Tropical beach"><span class="zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span></div>
+      <div class="gallery-item" data-category="culture"><img src="https://images.unsplash.com/photo-1573790387438-4da905039392?auto=format&fit=crop&w=500&q=70" alt="Bali culture"><span class="zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span></div>
+      <div class="gallery-item wide" data-category="city"><img src="https://images.unsplash.com/photo-1521295121783-8a321d551ad2?auto=format&fit=crop&w=900&q=70" alt="City travel planning"><span class="zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span></div>
+      <div class="gallery-item" data-category="mountain"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=500&q=70" alt="Mountain path"><span class="zoom"><i class="fa-solid fa-magnifying-glass-plus"></i></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div class="lightbox">
+  <button class="lightbox-close" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+  <button class="lightbox-prev" aria-label="Previous"><i class="fa-solid fa-chevron-left"></i></button>
+  <img src="" alt="Gallery preview">
+  <button class="lightbox-next" aria-label="Next"><i class="fa-solid fa-chevron-right"></i></button>
+</div>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="index.html" class="logo"><i class="fa-solid fa-compass"></i> Wander &amp; Wave</a>
+        <p>Crafting unforgettable journeys since 2011. Your trusted partner for tours, flights, and stays across the globe.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="packages.html">Packages</a></li>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="blog.html">Blog</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <ul class="footer-contact">
+          <li><i class="fa-solid fa-location-dot"></i> 24 Marine Drive, Mumbai, India</li>
+          <li><i class="fa-solid fa-phone"></i> +91 98765 43210</li>
+          <li><i class="fa-solid fa-envelope"></i> hello@wanderwave.com</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Wander &amp; Wave. All rights reserved.</span>
+      <div><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Sitemap</a></div>
+    </div>
+  </div>
+</footer>
+
+<button class="scroll-top" aria-label="Scroll to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+<script src="js/script.js"></script>
+<script src="js/slider.js"></script>
+<script src="js/gallery.js"></script>
+<script src="js/validation.js"></script>
+</body>
+</html>
